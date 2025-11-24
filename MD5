@@ -1,0 +1,10 @@
+48605a2bc336b07f3d4672559f91f667 *DESCRIPTION
+8006b34cefeaf9bba67405cda5e69d37 *NAMESPACE
+b2c638df21d2d56d279e8fcdbe8a567d *R/predict.R
+16b709701dc3f6944f6d065462895cf3 *R/quanda.R
+83291d59179642fd36663eed27dbe2a1 *R/utilities.R
+3790f3fb5081591954bc8d0b82b64440 *data/breast.rda
+560adbee3ffc369be67ca4d7c6ba9684 *data/datalist
+b40ca0588690ca00b6f9fc0aeae3df6c *man/breast.Rd
+48f5c43698f296ba426c0252f5ad38fd *man/predict.quanda.Rd
+d0373ec6c347f7dcff27808e1a43a31e *man/quanda.Rd
